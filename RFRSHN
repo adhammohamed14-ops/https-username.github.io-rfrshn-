@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RFRSHN - خضار مجمد فاخر</title>
+    <style>
+        body {font-family: Arial, sans-serif; background-color: #f7f9fc; margin: 0; padding: 0;}
+        .container {max-width: 600px; margin: 0 auto; padding: 20px; text-align: center;}
+        h1 {color: #2c3e50;}
+        p {color: #34495e; font-size: 18px;}
+        .product {background-color: #fff; padding: 15px; margin: 15px 0; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);}
+        .order-btn {display: inline-block; padding: 12px 25px; background-color: #27ae60; color: #fff; text-decoration: none; font-weight: bold; border-radius: 8px; margin-top: 15px;}
+        .order-btn:hover {background-color: #2ecc71;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>RFRSHN - خضار مجمد فاخر</h1>
+        <p>استمتعي بوقت راحتك واستلمي خضارك الطازة والجاهزة للطبخ مباشرة لحد بيتك!</p>
+        
+        <div class="product">
+            <h2>🥕 بسلة بجزر</h2>
+            <p>مغسولة، متقطعة بعناية، وجاهزة للطبخ فورًا.</p>
+        </div>
+        
+        <div class="product">
+            <h2>🥦 شوربة خضار</h2>
+            <p>فاخرة، طازجة، جاهزة للطبخ بسرعة وسهولة.</p>
+        </div>
+
+        <a class="order-btn" href="https://wa.me/201XXXXXXXXX" target="_blank">اطلبي الآن عبر واتساب</a>
+    </div>
+</body>
+</html>
